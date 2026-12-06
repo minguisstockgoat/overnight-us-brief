@@ -1,296 +1,320 @@
 {
-  "generatedAt": "2026-12-04T06:30:00.266614+09:00",
+  "generatedAt": "2026-12-07T07:03:21.575253+09:00",
   "window": {
-    "startKst": "2026-12-03T20:00:00+09:00",
-    "endKst": "2026-12-04T07:00:00+09:00",
-    "prevTradingDay": "2026-12-03"
+    "startKst": "2026-12-04T20:00:00+09:00",
+    "endKst": "2026-12-07T07:00:00+09:00",
+    "prevTradingDay": "2026-12-04"
   },
   "status": "ok",
   "headline": [
-    "뉴욕증시 혼조 마감: 나스닥 +0.34%, S&P500 +0.06%, 다우 -0.20%; 반도체지수 +3.9% 급등(골드만 마이크론 '매수' 상향, AMD·MU 강세)",
-    "미 10년물 국채금리 5.08%대로 상승, 실업수당 청구 18.1만 건(1969년 이후 최저)·ISM 서비스업 55.8로 호조 → 연준 긴축 우려, 오늘 밤 11월 고용보고서 대기",
-    "엔비디아 젠슨 황 상원 청문회: 대중국 칩 밀수·수출통제 추궁 속 주가는 +0.2% 마감, 트럼프 '혐의 없으면 조사 종결' 발언",
-    "비트코인 13% 안팎 폭락(약 5.1만 달러): NSA·CISA 양자내성암호 전환 촉구·빅테크 공동성명 여파, 양자컴퓨팅·사이버보안주는 급등",
-    "테슬라·스페이스X 크리스마스 전 합병 발표 추진 보도, 아마존 블루오리진 로켓 120회 추가 발사 계약; WTI 3% 하락(84.36달러)"
+    "엔비디아 -7.8%·SOX -6.4% 급락: 10-Q 제출 연기·내부통제 중대 결함·젠슨 황 CEO 조사, 오픈AI 매출 목표 20% 하회가 겹치며 AI 인프라주 투매 (S&P500 -1.47%, 나스닥 -2.37%)",
+    "11월 비농업고용 -6천명(예상 +9만), 실업률 4.0%로 하락 — 국채금리·달러 하락했으나 12/9 FOMC 25bp 인상 확률 95% 유지, 트럼프는 연준에 대폭 인하 압박",
+    "오라클 -9%대·코어위브 -11%대 등 오픈AI 연계 AI 인프라주 동반 급락, 오라클 CDS·2031년물 채권금리 사상 최고",
+    "AI·양자 암호위협 공포에 비트코인 5만달러 붕괴 후 4.2만달러대, 24시간 청산 36억달러+; 오픈AI·앤트로픽은 암호 취약점 발견 공동성명·PQC 전환 2027 상반기로 단축",
+    "TSMC 애리조나 신규 공장 착공(대미 투자 3,650억달러), 빅테크 CEO들 웨이퍼 증설 요구; SK하이닉스 솔리다임 뉴욕 450억달러 낸드공장 철회, 삼성전자 모덱서스 150억달러 인수 협상"
   ],
   "topics": [
     {
-      "title": "뉴욕증시 마감 및 반도체 강세",
+      "title": "엔비디아 내부통제 결함·10-Q 연기, 젠슨 황 조사 — 반도체 급락",
       "importance": "핵심",
       "region": "US",
-      "summary": "나스닥 +0.34%·S&P500 +0.06%·다우 -0.20%로 혼조 마감. 반도체지수는 3.9% 급등했으며 골드만삭스의 마이크론 매수 상향이 촉매. 씨티는 내년 말 S&P500 8,300 전망.",
+      "summary": "엔비디아가 재무보고 내부통제 중대 결함과 젠슨 황 CEO 이해충돌·수출통제 독립조사를 이유로 10-Q 제출을 연기하고 과거 재무제표 오류는 없다고 밝혔다. 주가 -7.8%, 필라델피아 반도체지수 -6.4%. 이후 미 법무장관은 엔비디아·황의 범죄 증거는 없다고 했고, 트럼프는 황을 옹호했으나 청문회에서 '모른다' 260회 답변 등 논란이 이어졌다.",
       "events": [
         {
-          "timeKst": "2026-12-03T20:07",
-          "summary": "골드만삭스, 마이크론 투자의견 '매수'로 상향. 2027년 내내 DRAM 공급 부족 지속 전망, 2028년 수요 불확실성은 리스크로 언급",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.edaily.co.kr/news/read?newsId=04460806645674912",
-          "tickers": [
-            "MU"
-          ]
-        },
-        {
-          "timeKst": "2026-12-03T20:33",
-          "summary": "골드만삭스, 도시바 성장에 따른 불확실성 지적하며 씨게이트 투자의견·목표가 하향",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.edaily.co.kr/news/read?newsId=04496886645674912",
-          "tickers": [
-            "STX",
-            "WDC"
-          ]
-        },
-        {
-          "timeKst": "2026-12-03T22:14",
-          "summary": "씨티그룹, 내년 말 S&P500 8,300 전망(약 12% 상승 여력)",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.newspim.com/news/view/20261203001420",
-          "tickers": [
-            "S&P500"
-          ]
-        },
-        {
-          "timeKst": "2026-12-03T23:34",
-          "summary": "뉴욕증시 다우 -0.93%, 나스닥 -0.50%, S&P500 -0.69%로 하락 출발",
+          "timeKst": "2026-12-04 22:59",
+          "summary": "세마포: 엔비디아 10-Q 제출 지연 예상 보도",
           "chat": "김치터미널",
           "link": null,
           "tickers": [
-            "DJI",
-            "IXIC",
-            "SPX"
+            "NVDA"
           ]
         },
         {
-          "timeKst": "2026-12-04T05:51",
-          "summary": "마감 동시호가 불균형: S&P500 10.87억 달러 매수 우위, 나스닥100 1.59억 달러 매도 우위, 다우 4.63억 달러 매수 우위",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-04T06:05",
-          "summary": "뉴욕증시 나스닥 +0.33%, S&P500 +0.08%, 다우 -0.20% 마감",
+          "timeKst": "2026-12-04 23:02",
+          "summary": "10-Q 지연 보도로 장전 7% 이상 급락",
           "chat": "김치터미널",
           "link": null,
           "tickers": [
-            "NAS100",
-            "SPX",
-            "DJI"
+            "NVDA"
           ]
         },
         {
-          "timeKst": "2026-12-04T06:08",
-          "summary": "엔비디아 소폭 하락에도 AMD·마이크론 급등으로 반도체지수 3.9% 상승 마감",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://n.news.naver.com/mnews/article/421/0009326339?rc=N&ntype=RANKING&sid=001",
+          "timeKst": "2026-12-05 06:47",
+          "summary": "엔비디아, 내부통제 결함으로 10-Q 연기 공식 발표 및 이사회의 황 CEO 이해상충 조사 확인",
+          "chat": "김치터미널",
+          "link": null,
           "tickers": [
+            "NVDA"
+          ]
+        },
+        {
+          "timeKst": "2026-12-05 07:15",
+          "summary": "시간외에서도 추가 하락, 오픈AI 매출 부진과 겹침",
+          "chat": "하나 중국/신흥국 전략 김경환",
+          "link": "https://wallstreetcn.com/articles/3787396#from=ios",
+          "tickers": [
+            "NVDA"
+          ]
+        },
+        {
+          "timeKst": "2026-12-05 10:28",
+          "summary": "엔비디아 3분기 보고서 기한 연장 및 내부통제 취약점 공시 내용 정리",
+          "chat": "루팡",
+          "link": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/d6bec06a-7276-4e4e-bd57-e81cd41ea637.pdf",
+          "tickers": [
+            "NVDA"
+          ]
+        },
+        {
+          "timeKst": "2026-12-05 13:43",
+          "summary": "의회 청문회 여파로 공시 관행 재검토, 대만발 통제품목 출하 규제준수 점검",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": [
+            "NVDA"
+          ]
+        },
+        {
+          "timeKst": "2026-12-07 06:14",
+          "summary": "미 법무장관: 엔비디아·황 수사대상 아님, 범죄 증거 없음",
+          "chat": "이상헌 부장 iM 지주/ESG/중소형주",
+          "link": "https://www.yna.co.kr/view/AKR20261207001800071?input=1195m",
+          "tickers": [
+            "NVDA"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "오픈AI 매출 정체와 AI 인프라·신용 리스크",
+      "importance": "핵심",
+      "region": "US",
+      "summary": "WSJ 보도로 오픈AI 11월 연환산 매출이 약 500억달러로 4분기 내부목표 대비 약 20% 낮고 두 달 전과 비슷하다는 점이 부각되며 오라클·코어위브·MS 등 연계주가 급락했다. 오라클 5년 CDS는 384.87bp로 사상 최고, 2031년물 달러채 수익률은 8.47%. 오픈AI는 IPO를 앞두고 지표를 사용자 수에서 매출로 전환하고 IPO를 2027년으로 미룬 것으로 전해졌다.",
+      "events": [
+        {
+          "timeKst": "2026-12-04 21:01",
+          "summary": "오픈AI 매출 부진 보도로 NVDA·AMD·MU·ORCL 장전 동반 하락, QQQ -1.75%",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": [
+            "NVDA",
             "AMD",
             "MU",
-            "NVDA"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "금리·채권·고용 매크로",
-      "importance": "핵심",
-      "region": "US",
-      "summary": "10년물 금리 5.09% 돌파, 실업수당 청구는 1969년 이후 최저, ISM 서비스업 호조로 긴축 우려 확대. 재무부 바이백에 사상 최대 응찰. 트럼프는 금리 인하 촉구. 오늘 밤 11월 고용보고서 발표.",
-      "events": [
-        {
-          "timeKst": "2026-12-03T20:07",
-          "summary": "미 재무부 10~20년 국채 바이백에 한도의 12.6배인 757.75억 달러 응찰, 역대 최대",
-          "chat": "아이비 리서치",
-          "link": "https://www.zerohedge.com/markets/scramble-liquidity-dealers-flood-treasury-record-76bn-buyback-offers-funding-squeeze",
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-03T22:30",
-          "summary": "11월 미국 기업 감원 계획 75,321명, 4년 만에 최대(챌린저)",
-          "chat": "프리라이프",
-          "link": "https://www.bloomberg.com/news/articles/2026-12-03/us-companies-announce-most-november-job-cuts-in-four-years",
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-03T22:30",
-          "summary": "주간 신규 실업수당 청구 18.1만 건으로 예상(19.15만) 하회",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-03T22:43",
-          "summary": "신규 실업수당 청구 건수 1969년 이후 최저",
-          "chat": "Pluto Research",
-          "link": null,
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-04T00:00",
-          "summary": "11월 ISM 서비스업 PMI 55.8로 예상(54.6) 상회, 고용은 위축. S&P글로벌 서비스업 PMI 확정치는 53.8로 예상 하회",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-04T01:05",
-          "summary": "미 국채금리 상승: 10년물 5.093%, 20년물 5.488%",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-04T05:01",
-          "summary": "트럼프, 미국 금리가 더 낮아져야 한다고 언급",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-04T05:55",
-          "summary": "실업수당 호조에 연준 금리 인상 가능성 93.5%까지 상승(트레이더 전망)",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": [
-            "Fed"
+            "ORCL",
+            "QQQ"
           ]
         },
         {
-          "timeKst": "2026-12-04T06:25",
-          "summary": "한국시간 오늘 밤 11:30 미 11월 비농업고용·실업률·시간당임금 발표 예정(예상 9만 명)",
-          "chat": "미국 주식 인사이더 🇺🇸 (US Stocks Insider)",
-          "link": null,
-          "tickers": []
-        }
-      ]
-    },
-    {
-      "title": "엔비디아 청문회·대중국 반도체 수출통제",
-      "importance": "핵심",
-      "region": "US",
-      "summary": "젠슨 황 상원 은행위 청문회에서 칩 밀수·우회수출 의혹과 증언 변경이 집중 추궁됨. 의회는 소환장·보안인가 취소까지 거론. 트럼프는 강력 조사 후 혐의 없으면 종결 입장. 주가는 장중 낙폭을 만회해 +0.2% 마감.",
-      "events": [
-        {
-          "timeKst": "2026-12-03T20:04",
-          "summary": "CNBC: 엔비디아 A800 칩이 이란의 미군기지 공격과 연관된 중국 위성 AI 학습에 사용된 정황. 엔비디아는 수출규정 준수·2023년 이후 A800 미판매 주장",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": [
-            "NVDA"
-          ]
-        },
-        {
-          "timeKst": "2026-12-03T22:42",
-          "summary": "워런 의원, 청문회에서 국가안보·부패 문제 초점 예고. 라운즈 의원은 중국의 최첨단 칩 접근 차단 강조",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": [
-            "NVDA"
-          ]
-        },
-        {
-          "timeKst": "2026-12-03T23:08",
-          "summary": "민주당, 황 CEO 상·하원 증언 준비 문구 중 수출통제 준수 관련 삭제 내용 조사",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": [
-            "NVDA"
-          ]
-        },
-        {
-          "timeKst": "2026-12-04T00:04",
-          "summary": "상원, 엔비디아에 칩 기록 보존 및 싱가포르·말레이시아 회계 자료 요구",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": [
-            "NVDA"
-          ]
-        },
-        {
-          "timeKst": "2026-12-04T00:55",
-          "summary": "상무부 고위 관계자가 엔비디아 칩 유출 조사를 차단·축소했다는 의혹 제기(메가스피드 포함). 상무부 부인",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": [
-            "NVDA"
-          ]
-        },
-        {
-          "timeKst": "2026-12-04T01:07",
-          "summary": "황 CEO, 칩 추적 기술 '플릿 인텔리전스' 개발·배치 및 네오클라우드 업체 사용 의무화 방침 밝힘",
+          "timeKst": "2026-12-04 21:36",
+          "summary": "WSJ: 오픈AI 11월 연환산 매출 약 500억달러, 내부 목표 약 20% 하회",
           "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.tokenpost.kr/news/breaking/448674",
+          "link": "https://www.tokenpost.kr/news/breaking/449270",
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-04 21:29",
+          "summary": "MSFT·ORCL 약세는 오픈AI향 RPO 비중이 높은 탓",
+          "chat": "Ghost Research",
+          "link": null,
           "tickers": [
-            "NVDA"
+            "MSFT",
+            "ORCL"
           ]
         },
         {
-          "timeKst": "2026-12-04T01:24",
-          "summary": "트럼프, 엔비디아·황 강력 조사 촉구하면서도 중대 위법 없으면 종결해 사업에 집중하게 해야 한다고 언급",
+          "timeKst": "2026-12-05 00:14",
+          "summary": "오라클 5년 CDS 21.27bp 급등한 384.87로 사상 최고",
           "chat": "김치터미널",
           "link": null,
           "tickers": [
-            "NVDA"
+            "ORCL"
           ]
         },
         {
-          "timeKst": "2026-12-04T03:12",
-          "summary": "상원 은행위, 12/17 청문회 불참 시 러트닉 상무장관 소환장 발부 의결",
-          "chat": "김치터미널",
-          "link": null,
+          "timeKst": "2026-12-05 04:06",
+          "summary": "오라클 8% 급락, 코어위브 11% 급락",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.edaily.co.kr/news/read?newsId=01157846645675568",
           "tickers": [
-            "NVDA"
+            "ORCL",
+            "CRWV"
           ]
         },
         {
-          "timeKst": "2026-12-04T04:31",
-          "summary": "황 CEO, 시스템통합업체 직원의 중국 유출 인정, DOJ·SEC 조사 협조 및 수출통제 준수 강조",
-          "chat": "김치터미널",
-          "link": null,
+          "timeKst": "2026-12-05 09:10",
+          "summary": "오픈AI IPO 2027년 연기, 1.25조달러 가치로 최대 200억달러 조달 추진",
+          "chat": "루팡",
+          "link": "https://news.bloomberglaw.com/business-and-practice/openai-tells-staff-to-target-revenue-as-north-star-before-ipo?utm",
           "tickers": [
-            "NVDA"
+            "OpenAI"
           ]
         },
         {
-          "timeKst": "2026-12-04T06:06",
-          "summary": "셔먼 의원, DNI에 황 CEO 보안인가 취소 요구",
+          "timeKst": "2026-12-05 20:53",
+          "summary": "OpenAI CFO 광고 연환산 30억달러 언급, 사이버먼데이 단일일 환산 기준이라는 지적",
+          "chat": "하나 중국/신흥국 전략 김경환",
+          "link": "https://money.udn.com/money/story/123398/9922401?from=ednappsharing",
+          "tickers": [
+            "OpenAI"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "미국 11월 고용 쇼크와 FOMC·CPI 대기",
+      "importance": "핵심",
+      "region": "US",
+      "summary": "11월 비농업고용이 -6천명으로 예상(+9만)을 크게 밑돌고 9·10월 합계 7.8만 하향 수정됐으나 실업률은 4.0%로 하락. 시장은 12/9 FOMC에서 25bp 인상을 95% 반영하되 2027년 추가 인상 기대는 축소. 트럼프는 대폭 금리 인하를 압박하고 백악관 해싯은 인상 압박 요인이 없다고 발언. 이번 주 FOMC(워시 기자회견)와 11월 CPI, 브로드컴·어도비·코스트코 실적이 변수.",
+      "events": [
+        {
+          "timeKst": "2026-12-04 22:30",
+          "summary": "11월 비농업 -6천명(예상 +9만), 실업률 4.0%, 시간당임금 전년비 3.0%",
+          "chat": "타점 읽어주는 여자(타자)",
+          "link": null,
+          "tickers": [
+            "MACRO"
+          ]
+        },
+        {
+          "timeKst": "2026-12-04 23:02",
+          "summary": "고용 부진에 10년물 금리 6bp 이상 하락, 달러인덱스 급락",
+          "chat": "하나 중국/신흥국 전략 김경환",
+          "link": "https://wallstreetcn.com/articles/3787343#from=ios",
+          "tickers": [
+            "미국 국채 10년물",
+            "달러인덱스"
+          ]
+        },
+        {
+          "timeKst": "2026-12-04 22:40",
+          "summary": "고용 쇼크에도 12월 25bp 인상 확률 95%, 2027년 추가 인상 기대는 축소",
           "chat": "김치터미널",
           "link": null,
           "tickers": [
+            "MACRO"
+          ]
+        },
+        {
+          "timeKst": "2026-12-05 00:46",
+          "summary": "해싯: 연준의 금리 인상 압박 요인 없어 보임",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-05 07:32",
+          "summary": "야르데니, 연준 50bp 인상 전망 철회, 25bp 인상 후 비둘기 신호 예상",
+          "chat": "하나 중국/신흥국 전략 김경환",
+          "link": "https://wallstreetcn.com/livenews/3210884?ivk=1#from=ios",
+          "tickers": [
+            "연준"
+          ]
+        },
+        {
+          "timeKst": "2026-12-07 00:39",
+          "summary": "트럼프, 고금리 비판하며 신속하고 거대한 금리 인하 촉구",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-07 06:04",
+          "summary": "이번 주 9일 FOMC 결과·10일 11월 CPI·브로드컴 실적 대기",
+          "chat": "이상헌 부장 iM 지주/ESG/중소형주",
+          "link": "https://www.mt.co.kr/world/2026/12/07/2026120520121893685",
+          "tickers": [
+            "AVGO",
             "NVDA"
           ]
         }
       ]
     },
     {
-      "title": "비트코인 폭락·양자내성암호(PQC) 쇼크",
+      "title": "미국 증시 마감: 기술주 중심 급락",
+      "importance": "핵심",
+      "region": "US",
+      "summary": "AI 수익성·회계 불안과 고용 충격이 겹쳐 4일 뉴욕증시 하락 마감(다우 -0.77%, S&P500 -1.47%, 나스닥 -2.37%). 10년물 금리 하락, VIX 17% 이상 급등, 공포탐욕지수 41. 엔비디아·브로드컴 -7~8%, MS -3.7%, 반면 일라이릴리·앤트로픽 등은 방어적 순환매로 상승. BofA 하트넷은 투매 부재와 경착륙 리스크 과소평가를 경고.",
+      "events": [
+        {
+          "timeKst": "2026-12-04 21:33",
+          "summary": "모건스탠리 미 대형은행 업종 투자의견 '중립'으로 하향",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": [
+            "MS"
+          ]
+        },
+        {
+          "timeKst": "2026-12-04 23:33",
+          "summary": "뉴욕증시 혼조 출발 후 나스닥 1%대 하락",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": [
+            "나스닥"
+          ]
+        },
+        {
+          "timeKst": "2026-12-05 02:31",
+          "summary": "필라델피아 반도체지수 7%대 급락, 주요 반도체주 8% 이상 하락",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.tokenpost.kr/news/breaking/449411",
+          "tickers": [
+            "NVDA",
+            "AMD",
+            "AVGO",
+            "INTC"
+          ]
+        },
+        {
+          "timeKst": "2026-12-05 06:14",
+          "summary": "다우 -0.77%·S&P -1.47%·나스닥 -2.37% 하락 마감",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://n.news.naver.com/mnews/article/374/0000547757?rc=N&ntype=RANKING&sid=001",
+          "tickers": [
+            "SPY",
+            "QQQ",
+            "DIA"
+          ]
+        },
+        {
+          "timeKst": "2026-12-05 06:30",
+          "summary": "AI 수익성 우려와 부진한 고용 겹쳐 기술주 급락, 제약·바이오 등 방어주 순환매",
+          "chat": "사제콩이_서상영",
+          "link": null,
+          "tickers": [
+            "NVDA",
+            "ORCL",
+            "LLY"
+          ]
+        },
+        {
+          "timeKst": "2026-12-04 20:53",
+          "summary": "BofA 하트넷: 경기침체 위험 과소평가, 투매 현상 부재로 리스크오프 유지",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "title": "가상자산 급락: AI·양자 암호위협 공포와 대규모 청산",
       "importance": "핵심",
       "region": "글로벌",
-      "summary": "NSA·CISA의 AI발 암호 위험 경고와 빅테크 8사 PQC 전환 지지 성명으로 비트코인이 13~14% 폭락(5.1만 달러대), 코인 시총 2조 달러 하회·청산 27억 달러 이상. 반면 양자컴퓨팅·사이버보안주는 급등. 일각에선 위협 과장 반론.",
+      "summary": "AI·양자컴퓨팅의 암호체계 위협 우려로 비트코인이 2024년 이후 처음 5만달러를 하회, 이후 4.2만달러대까지 하락. 24시간 청산 36억달러 이상, 현물 ETF 대규모 순유출. 오픈AI·앤트로픽이 AI 모델 테스트 중 암호 취약점 발견을 공동 발표하고 PQC 전환을 2027 상반기로 앞당겼으며, 오픈AI의 P=BQP 해독설은 부인됐다. NSA는 암호 연구 규제를 검토 중이라는 보도.",
       "events": [
         {
-          "timeKst": "2026-12-03T20:07",
-          "summary": "NSA·CISA가 AI 관련 보안 우려로 양자내성 암호 전환을 촉구, 비트코인 등 암호화폐 하락",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-03T20:56",
-          "summary": "IBM·아이온큐·팔로알토·크라우드스트라이크 등 장전 랠리, 비트코인은 약 10% 급락",
-          "chat": "김치터미널",
-          "link": null,
+          "timeKst": "2026-12-04 21:21",
+          "summary": "비트코인 5만달러 지지 테스트, 오픈AI 실망감 확산",
+          "chat": "타점 읽어주는 여자(타자)",
+          "link": "https://www.blockmedia.co.kr/archives/1174665?utm_source=telegram&utm_medium=social",
           "tickers": [
-            "IBM",
-            "IONQ",
-            "PANW",
-            "CRWD",
-            "MSTR",
-            "COIN"
+            "BTC",
+            "ETH"
           ]
         },
         {
-          "timeKst": "2026-12-03T21:59",
-          "summary": "비트코인 13.66% 폭락(51,085달러), FTX 사태 이후 최대 일일 하락폭 전망",
+          "timeKst": "2026-12-05 03:05",
+          "summary": "비트코인 6.44% 급락해 49,357달러, 2024년 8월 이후 첫 5만달러 하회",
           "chat": "김치터미널",
           "link": null,
           "tickers": [
@@ -298,302 +322,280 @@
           ]
         },
         {
-          "timeKst": "2026-12-03T22:31",
-          "summary": "UC버클리 벤 레히트 교수, 앤트로픽의 암호 붕괴 연구를 실행 불가능한 이론으로 비판",
-          "chat": "TIME ACT!VE ETF",
-          "link": "https://www.argmin.net/p/cryptopocalypse⁠",
-          "tickers": []
+          "timeKst": "2026-12-05 09:25",
+          "summary": "비트코인 5만달러 하회, 2년 4개월 만에 최저치",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://n.news.naver.com/mnews/article/448/0000655438?rc=N&ntype=RANKING&sid=001",
+          "tickers": [
+            "BTC"
+          ]
         },
         {
-          "timeKst": "2026-12-03T23:24",
-          "summary": "아마존·앤스로픽·애플·구글·MS·오픈AI·오라클 등 빅테크 NIST PQC 표준 조속 전환 촉구 공동성명",
-          "chat": "민구의 뉴스",
-          "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+          "timeKst": "2026-12-05 09:37",
+          "summary": "오픈AI 암호 해독 혁신설 루머로 4.5만달러 아래 일시 급락, 이후 부인",
+          "chat": "김치터미널",
+          "link": null,
           "tickers": [
-            "AMZN",
+            "BTC",
+            "OpenAI"
+          ]
+        },
+        {
+          "timeKst": "2026-12-06 08:06",
+          "summary": "오픈AI·앤트로픽, 암호체계 수학적 취약점 공동 발표, PQC 전환 2027 상반기로 단축",
+          "chat": "미국 주식 인사이더 🇺🇸 (US Stocks Insider)",
+          "link": null,
+          "tickers": [
+            "OpenAI",
+            "Anthropic"
+          ]
+        },
+        {
+          "timeKst": "2026-12-06 22:09",
+          "summary": "가상자산 하루 강제청산 36.7억달러, 역대 5위",
+          "chat": "미국 주식 인사이더 🇺🇸 (US Stocks Insider)",
+          "link": null,
+          "tickers": [
+            "BTC",
+            "ETH"
+          ]
+        },
+        {
+          "timeKst": "2026-12-07 06:06",
+          "summary": "NSA, AI 기반 암호연구 규제 검토, 빅테크 관련 연구 이미 중단",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": [
+            "GOOGL",
+            "OpenAI",
+            "Anthropic"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TSMC 미국 투자 확대와 반도체 공급망 재편",
+      "importance": "주요",
+      "region": "US",
+      "summary": "TSMC가 애리조나 신규 공장(P5) 착공식을 열고 1,000억달러를 추가해 대미 총투자를 3,650억달러로 확대. 애플·AMD·브로드컴·퀄컴 CEO들이 웨이퍼 증설을 요청했고 웨이저자 회장은 장비업체 납품 병목을 지적. 반면 SK하이닉스 자회사 솔리다임은 뉴욕주 450억달러 낸드공장 계획을 철회, 마이크론은 소비자용 낸드에서 철수해 AI 데이터센터 SSD에 집중.",
+      "events": [
+        {
+          "timeKst": "2026-12-04 22:28",
+          "summary": "트럼프, TSMC 회담 예정 및 텍사스 시설 건설 가능성 언급",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": [
+            "TSM"
+          ]
+        },
+        {
+          "timeKst": "2026-12-04 22:04",
+          "summary": "솔리다임, 450억달러 규모 뉴욕 낸드 공장 투자 철회",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.tokenpost.kr/news/breaking/449278",
+          "tickers": [
+            "000660.KS"
+          ]
+        },
+        {
+          "timeKst": "2026-12-05 03:28",
+          "summary": "트럼프: TSMC 대미 투자 최대 3,650억달러",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": [
+            "TSMC"
+          ]
+        },
+        {
+          "timeKst": "2026-12-05 07:34",
+          "summary": "TSMC CEO, 미국 투자 1,000억달러 추가 확대 확인",
+          "chat": "하나 중국/신흥국 전략 김경환",
+          "link": null,
+          "tickers": [
+            "TSMC"
+          ]
+        },
+        {
+          "timeKst": "2026-12-05 13:30",
+          "summary": "웨이저자 회장, 웨이퍼 부족 책임을 ASML·AMAT·램리서치 납품 지연으로 돌려",
+          "chat": "하나 중국/신흥국 전략 김경환",
+          "link": "https://wallstreetcn.com/articles/3787420#from=ios",
+          "tickers": [
+            "TSMC",
+            "ASML",
+            "AMAT",
+            "LRCX"
+          ]
+        },
+        {
+          "timeKst": "2026-12-05 21:01",
+          "summary": "마이크론, 스마트폰용 낸드 사실상 철수하고 AI 데이터센터 집중",
+          "chat": "미국 주식 인사이더 🇺🇸 (US Stocks Insider)",
+          "link": null,
+          "tickers": [
+            "MU"
+          ]
+        },
+        {
+          "timeKst": "2026-12-06 11:34",
+          "summary": "피닉스 P5 착공, 빅테크 CEO들 추가 캐파 요청",
+          "chat": "루팡",
+          "link": "https://money.udn.com/money/story/5612/9921408",
+          "tickers": [
+            "TSMC",
             "AAPL",
-            "GOOGL",
-            "MSFT",
-            "ORCL"
+            "AMD",
+            "AVGO",
+            "QCOM"
           ]
-        },
-        {
-          "timeKst": "2026-12-04T01:36",
-          "summary": "비트코인 하루 14% 가까이 하락, 가상자산 시총 2조 달러 하회",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.tokenpost.kr/news/breaking/448691",
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-04T03:38",
-          "summary": "코인베이스 CEO, 양자 내성 보안 '코드 레드' 선포",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": [
-            "COIN"
-          ]
-        },
-        {
-          "timeKst": "2026-12-04T05:34",
-          "summary": "가상자산 청산 27억 달러 상회(롱 10.2억·숏 1.5억 달러 등)",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.tokenpost.kr/news/breaking/448828",
-          "tickers": []
         }
       ]
     },
     {
-      "title": "테슬라·스페이스X 합병 및 머스크 보상안",
+      "title": "삼성전자 모덱서스 인수·AI 데이터센터 인프라 M&A·투자",
       "importance": "주요",
       "region": "US",
-      "summary": "CNBC가 테슬라·스페이스X가 크리스마스 전 합병 발표를 추진 중이라고 보도. 테슬라 주총에서 머스크 보상안 자문표결이 승인되고 합병은 다루지 않았다.",
+      "summary": "삼성전자가 데이터센터 냉각업체 모덱서스 솔루션을 약 150억달러 전액 현금으로 인수하는 협상이 막바지(모덱서스 시간외 급등). 마벨은 루멘텀을 1,150억달러 전량 주식으로 인수 합의, F5는 제니티를 7억달러에 인수. 아폴로·골드만이 스페이스X GPU 구매용 440억달러 채권 발행을 확정.",
       "events": [
         {
-          "timeKst": "2026-12-03T21:42",
-          "summary": "테슬라 선행 PER 약 195배 속 스페이스X 합병 가격 책정 논란",
+          "timeKst": "2026-12-04 20:06",
+          "summary": "F5, AI보안 제니티 7억달러 인수·매출 전망 상향",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.mk.co.kr/news/stock/12226532",
+          "tickers": [
+            "FFIV"
+          ]
+        },
+        {
+          "timeKst": "2026-12-05 06:43",
+          "summary": "아폴로·골드만, 스페이스X GPU용 440억달러 채권 가격 확정",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.tokenpost.kr/news/breaking/449543",
+          "tickers": [
+            "스페이스X"
+          ]
+        },
+        {
+          "timeKst": "2026-12-05 07:30",
+          "summary": "삼성전자 모덱서스 150억달러 인수 협상, 모덱서스 시간외 급등",
           "chat": "하나 중국/신흥국 전략 김경환",
-          "link": "https://wallstreetcn.com/articles/3787294#from=ios",
+          "link": "https://wallstreetcn.com/livenews/3210887?ivk=1#from=ios",
           "tickers": [
-            "TSLA"
+            "삼성전자",
+            "MOD"
           ]
         },
         {
-          "timeKst": "2026-12-04T01:35",
-          "summary": "테슬라-스페이스X 합병 협상 진전, 예측시장 크리스마스 전 합병 확률 급등",
-          "chat": "김치터미널",
-          "link": null,
+          "timeKst": "2026-12-06 00:08",
+          "summary": "마벨, 루멘텀 1,150억달러 전량 주식 교환 인수 합의",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.tokenpost.kr/news/breaking/449973",
           "tickers": [
-            "TSLA"
-          ]
-        },
-        {
-          "timeKst": "2026-12-04T04:35",
-          "summary": "CNBC: 두 회사가 크리스마스까지 합병 발표를 목표",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": [
-            "TSLA"
-          ]
-        },
-        {
-          "timeKst": "2026-12-04T06:15",
-          "summary": "테슬라 주주들, 머스크 2025년 보상안에 찬성 투표",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": [
-            "TSLA"
-          ]
-        },
-        {
-          "timeKst": "2026-12-04T06:26",
-          "summary": "테슬라 주총: 이사 재선임, 의장은 합병 사안 논의 없다고 언급",
-          "chat": "미국 주식 인사이더 🇺🇸 (US Stocks Insider)",
-          "link": null,
-          "tickers": [
-            "TSLA"
+            "MRVL",
+            "LITE"
           ]
         }
       ]
     },
     {
-      "title": "AI 인프라·빅테크 동향",
-      "importance": "주요",
-      "region": "US",
-      "summary": "골드만은 내년 글로벌 AI 투자 1.8조 달러·부채조달 비중 확대를 전망. 아마존은 블루오리진과 120회 추가 발사 계약, 구글은 대규모 데이터센터·웨이모 공개매수 추진.",
-      "events": [
-        {
-          "timeKst": "2026-12-03T20:01",
-          "summary": "아마존, 위성인터넷 '레오' 구축 위해 블루오리진 뉴 글렌 로켓 120회 추가 발사 계약",
-          "chat": "미국 주식 인사이더 🇺🇸 (US Stocks Insider)",
-          "link": null,
-          "tickers": [
-            "AMZN"
-          ]
-        },
-        {
-          "timeKst": "2026-12-03T20:21",
-          "summary": "골드만삭스: 내년 글로벌 AI 투자 1조8천억 달러(+60%), 자금조달이 부채 중심으로 이동",
-          "chat": "하나 중국/신흥국 전략 김경환",
-          "link": null,
-          "tickers": [
-            "NVDA",
-            "MSFT"
-          ]
-        },
-        {
-          "timeKst": "2026-12-03T21:09",
-          "summary": "구글, 조지아주 데이터센터 22.6조원 투자 발표. 스노우플레이크 3분기 제품매출 +45%",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.tokenpost.kr/news/breaking/448538",
-          "tickers": [
-            "GOOGL",
-            "SNOW"
-          ]
-        },
-        {
-          "timeKst": "2026-12-03T21:34",
-          "summary": "ChatGPT 유료 구독자 1억 명 돌파, 분기 매출 100억 달러",
-          "chat": "프리라이프",
-          "link": "https://wallstreetcn.com/articles/3787272",
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-04T04:31",
-          "summary": "웨이모, 약 1,400억 달러 가치 공개매수 논의",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": [
-            "GOOGL"
-          ]
-        },
-        {
-          "timeKst": "2026-12-04T05:49",
-          "summary": "구글, 오픈AI 음성모델의 1/5 가격 '제미나이 4 라이브' 공개",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218059",
-          "tickers": [
-            "GOOGL"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "미국 실적·개별종목 반응",
-      "importance": "주요",
-      "region": "US",
-      "summary": "크로거·달러제너럴·SAIC 호조, 빅토리아시크릿·빌드어베어·호멜·C3 AI·세일즈포스 등은 가이던스·실적 부진으로 급락.",
-      "events": [
-        {
-          "timeKst": "2026-12-03T20:49",
-          "summary": "C3 AI, 연간 가이던스 철회에 개장 전 18% 급락",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.edaily.co.kr/news/read?newsId=04513286645674912",
-          "tickers": [
-            "AI"
-          ]
-        },
-        {
-          "timeKst": "2026-12-03T23:12",
-          "summary": "크로거 3분기 EPS 1.23달러·매출 348.7억 달러 상회, 연간 EPS 가이던스 상향(20억 달러 자사주 매입)",
-          "chat": "FundEasy_Earnings Calls",
-          "link": null,
-          "tickers": [
-            "KR"
-          ]
-        },
-        {
-          "timeKst": "2026-12-04T00:13",
-          "summary": "빅토리아시크릿, 3분기 매출 상회에도 EPS 부진·Q4 가이던스 약세로 급락",
-          "chat": "FundEasy_Earnings Calls",
-          "link": null,
-          "tickers": [
-            "VSXY"
-          ]
-        },
-        {
-          "timeKst": "2026-12-04T00:42",
-          "summary": "달러제너럴 3분기 EPS 1.49달러, 동일매장매출 +3.1%, 연간 가이던스 상향",
-          "chat": "FundEasy_Earnings Calls",
-          "link": null,
-          "tickers": [
-            "DG"
-          ]
-        },
-        {
-          "timeKst": "2026-12-04T01:12",
-          "summary": "SAIC, 3분기 EPS 3.07달러로 상회·가이던스 상향에 17% 이상 급등",
-          "chat": "FundEasy_Earnings Calls",
-          "link": null,
-          "tickers": [
-            "SAIC"
-          ]
-        },
-        {
-          "timeKst": "2026-12-04T01:50",
-          "summary": "세일즈포스, 4분기 가이던스 실망에 8% 급락",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.edaily.co.kr/news/read?newsId=01138166645675240",
-          "tickers": [
-            "CRM"
-          ]
-        },
-        {
-          "timeKst": "2026-12-04T02:08",
-          "summary": "호멜푸즈, 실적 부진·수익성 우려에 14% 급락",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.edaily.co.kr/news/read?newsId=01170966645675240",
-          "tickers": [
-            "HRL"
-          ]
-        },
-        {
-          "timeKst": "2026-12-04T03:07",
-          "summary": "빌드어베어 3분기 매출·이익 부진, 장중 -35% 폭락",
-          "chat": "주식콩",
-          "link": null,
-          "tickers": [
-            "BBW"
-          ]
-        },
-        {
-          "timeKst": "2026-12-04T06:16",
-          "summary": "장 마감 후 서비스타이탄·울타뷰티·도큐사인 호실적·가이던스 상향(서비스타이탄 시간외 -5%, 울타 +2%)",
-          "chat": "미국 주식 인사이더 🇺🇸 (US Stocks Insider)",
-          "link": null,
-          "tickers": [
-            "TTAN",
-            "ULTA",
-            "DOCU"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "유가·원자재·환율·지정학",
+      "title": "중동·지정학: 호르무즈·이란·F-16 추락",
       "importance": "주요",
       "region": "글로벌",
-      "summary": "WTI 3% 급락(84.36달러), 브렌트 92.94달러. 후티가 사우디 시설 공격 주장. 엔화는 USD/JPY 160선, 미·일 재무장관 외환시장 긴밀 협력 합의.",
+      "summary": "호르무즈 해협 인근에서 미 F-16이 추락했고 중부사령부는 아군 오인사격이라고 확인. 이란 무인수상정 격파, 앙골라 유조선 무력화, UAE 푸자이라 인근 유조선 피격 등 해상 긴장 지속. WTI는 1.43% 하락한 83.15달러, 카타르 노스필드 확장 지연, CIA 국장은 이란이 연말까지 석유수입을 상실할 것이라고 발언.",
       "events": [
         {
-          "timeKst": "2026-12-03T21:59",
-          "summary": "USD/JPY 0.4% 하락, 장중 160.19",
+          "timeKst": "2026-12-05 03:17",
+          "summary": "중부사령부, 기뢰 부설 시도 이란 무인수상정 격파",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.tokenpost.kr/news/breaking/449445",
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-05 04:31",
+          "summary": "WTI 1.43% 하락한 83.15달러 마감",
           "chat": "김치터미널",
           "link": null,
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-05 08:10",
+          "summary": "WSJ: 호르무즈 인근 미 F-16 추락, 조종사 수상드론으로 구조",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.sedaily.com/NewsView/20123103",
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-05 17:29",
+          "summary": "UAE 푸자이라 동쪽 해상서 유조선 피격·화재, 선원 무사",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-07 06:20",
+          "summary": "중부사령부: F-16 추락은 아군 전투기 오인사격",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.newsis.com/view/NISX20261207_0003897788",
+          "tickers": []
+        }
+      ]
+    },
+    {
+      "title": "트럼프 관세·정책 발언",
+      "importance": "주요",
+      "region": "US",
+      "summary": "트럼프가 미국 내 공장을 짓지 않는 기업에 최대 300% 관세를 경고하며 한국·일본·중국 등을 지목. 중국산 핵심광물·자석 금지에 국방부 계약업체 면제를 허용할 방침이라 MP머터리얼즈가 5% 하락. 미 증시는 6~7일부터 하루 23시간 거래 체제로 전환.",
+      "events": [
+        {
+          "timeKst": "2026-12-05 00:14",
+          "summary": "미 국방부, 중국산 핵심광물·자석 금지에 방산 계약업체 면제 허용 방침",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-05 06:06",
+          "summary": "MP머터리얼즈, 중국산 광물 허용 추진에 5% 하락",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.edaily.co.kr/news/read?newsId=01272646645675568",
           "tickers": [
-            "USD/JPY"
+            "MP"
           ]
         },
         {
-          "timeKst": "2026-12-03T23:36",
-          "summary": "베센트·가타야마 회담, 외환시장 변동성에 긴밀 협력 합의",
-          "chat": "김치터미널",
-          "link": null,
+          "timeKst": "2026-12-05 12:37",
+          "summary": "트럼프, 미국 내 공장 안 지으면 300% 관세 경고",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://n.news.naver.com/mnews/article/050/0000114182?rc=N&ntype=RANKING&sid=001",
           "tickers": []
         },
         {
-          "timeKst": "2026-12-04T01:11",
-          "summary": "예멘 후티, 사우디 동서 송유관 펌프장·알샤기크 발전소 공격 주장",
-          "chat": "김치터미널",
-          "link": null,
+          "timeKst": "2026-12-05 16:33",
+          "summary": "나스닥 등 미국 거래소 주 5일 23시간 거래로 확대",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.tokenpost.kr/news/breaking/449808",
           "tickers": []
+        }
+      ]
+    },
+    {
+      "title": "일본은행 12월 금리 인상 추진·엔화",
+      "importance": "주요",
+      "region": "아시아",
+      "summary": "일본은행이 12월 17~18일 회의에서 정책금리를 1.25%에서 1.5%로 인상할 계획을 정부에 통보한 것으로 보도됐다. 달러/엔은 161엔을 돌파했고 노무라는 미 재무부가 165엔 전까지 일본의 단독 개입을 묵인할 수 있다고 분석.",
+      "events": [
+        {
+          "timeKst": "2026-12-05 18:58",
+          "summary": "노무라: BOJ 인상 시그널에도 엔화 약세, 달러/엔 161엔 돌파",
+          "chat": "하나 중국/신흥국 전략 김경환",
+          "link": "https://wallstreetcn.com/articles/3787432#from=ios",
+          "tickers": [
+            "달러/엔"
+          ]
         },
         {
-          "timeKst": "2026-12-04T04:31",
-          "summary": "WTI 1월물 84.36달러로 3.02% 하락 마감",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-04T04:46",
-          "summary": "브렌트유 2.51% 하락한 92.94달러 마감",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-04T05:22",
-          "summary": "USTR 그리어, 상무부 반도체 수출통제 루프홀 차단 지지",
+          "timeKst": "2026-12-06 15:20",
+          "summary": "BOJ, 12/17~18일 회의서 금리 1.5% 인상 계획 정부 통보",
           "chat": "김치터미널",
           "link": null,
           "tickers": []
@@ -601,54 +603,129 @@
       ]
     },
     {
-      "title": "M&A·기타 기업 이슈",
+      "title": "AI 모델·빅테크 동향 (구글 제미나이, 테슬라, xAI)",
       "importance": "참고",
       "region": "US",
-      "summary": "허쉬의 빌트 브랜즈 인수, 스카이웍스-코보 합병 등 M&A와 일부 종목 투자의견 변동.",
+      "summary": "구글 제미나이 4 네온 출시 후 API 처리량·유료 구독이 사상 최고를 기록했다는 발언과 안티그래비티 WAU 500만 돌파. 머스크는 고품질 대규모 GPU 클러스터 임대료는 오르고 소규모만 하락한다고 반박했고 콜로서스 2 전력은 한 달 내 2배 확대 예정. 프랑스는 12/15 EU 회의서 테슬라 주행보조 승인을 지지, 앤트로픽은 21일 나스닥100 편입.",
       "events": [
         {
-          "timeKst": "2026-12-03T21:10",
-          "summary": "허쉬, 단백질바 빌트 브랜즈 28억 달러에 인수",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.mk.co.kr/news/stock/12225602",
-          "tickers": [
-            "HSY"
-          ]
-        },
-        {
-          "timeKst": "2026-12-04T01:38",
-          "summary": "인텔, 22억 달러 규모 특허 배상 소송 최종 승소",
+          "timeKst": "2026-12-04 20:26",
+          "summary": "프랑스, 12/15 EU 회의서 테슬라 자율주행 승인 지지",
           "chat": "김치터미널",
           "link": null,
           "tickers": [
-            "INTC"
+            "TSLA"
           ]
         },
         {
-          "timeKst": "2026-12-04T04:21",
-          "summary": "스카이웍스, 코보 인수 조기 종결 기대 및 연 5억 달러 시너지 자신",
+          "timeKst": "2026-12-05 03:04",
+          "summary": "앤트로픽, 21일 나스닥100 편입 예정",
           "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.mk.co.kr/news/stock/12225730",
+          "link": "https://www.edaily.co.kr/news/read?newsId=04542806645675240",
           "tickers": [
-            "SWKS",
-            "QRVO"
+            "앤트로픽",
+            "나스닥100"
           ]
         },
         {
-          "timeKst": "2026-12-04T04:59",
-          "summary": "스트랜, 하트 행크스를 주당 4.60달러 현금 인수(64% 프리미엄)",
+          "timeKst": "2026-12-06 10:17",
+          "summary": "머스크: 고품질 네트워킹 대규모 GPU 클러스터 임대료 상승, 소규모는 하락",
+          "chat": "루팡",
+          "link": null,
+          "tickers": [
+            "NVDA"
+          ]
+        },
+        {
+          "timeKst": "2026-12-06 13:08",
+          "summary": "세미애널리시스: B300·GB300 임대가 11월 10% 하락, 머스크는 시장 양극화로 반박",
+          "chat": "하나 중국/신흥국 전략 김경환",
+          "link": "https://wallstreetcn.com/articles/3787445#from=ios",
+          "tickers": [
+            "NVDA",
+            "TSLA"
+          ]
+        },
+        {
+          "timeKst": "2026-12-06 19:43",
+          "summary": "구글 안티그래비티 주간 활성 사용자 500만명 돌파",
+          "chat": "Ghost Research",
+          "link": "https://x.com/_mohansolo/status/2129336314948681895",
+          "tickers": [
+            "GOOGL"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "주요 기업 실적·특징주",
+      "importance": "참고",
+      "region": "US",
+      "summary": "도큐사인 +14%·센티넬원 +21%는 호실적, 가이드와이어는 가이던스 부진으로 -9%, 모더나는 흑색종 3상 호조와 가이던스 상향으로 강세. 울타뷰티는 가이던스 상향, 크로거는 20억달러 자사주 매입 승인. 유튜브가 광고 외부개방을 논의한다는 소식에 트레이드데스크 급등, 모건스탠리는 포드 상향·BofA는 모건스탠리 하향.",
+      "events": [
+        {
+          "timeKst": "2026-12-04 20:14",
+          "summary": "울타뷰티 3분기 호실적과 연간 가이던스 상향, NFL 파트너십",
           "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.mk.co.kr/news/stock/12225733",
-          "tickers": []
+          "link": "https://www.edaily.co.kr/news/read?newsId=04319766645675240",
+          "tickers": [
+            "ULTA"
+          ]
+        },
+        {
+          "timeKst": "2026-12-04 21:45",
+          "summary": "모건스탠리, 포드 '비중확대' 상향·목표가 15달러",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": [
+            "F",
+            "MS"
+          ]
+        },
+        {
+          "timeKst": "2026-12-05 00:30",
+          "summary": "유튜브 광고 외부 개방 검토에 트레이드데스크 급등",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.edaily.co.kr/news/read?newsId=01115206645675568",
+          "tickers": [
+            "TTD"
+          ]
+        },
+        {
+          "timeKst": "2026-12-05 05:22",
+          "summary": "센티넬원 3분기 호실적에 21% 급등",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.edaily.co.kr/news/read?newsId=01193926645675568",
+          "tickers": [
+            "S"
+          ]
+        },
+        {
+          "timeKst": "2026-12-05 05:24",
+          "summary": "도큐사인 AI 계약관리 성장·가이던스 상향에 14% 급등",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.edaily.co.kr/news/read?newsId=01197206645675568",
+          "tickers": [
+            "DOCU"
+          ]
+        },
+        {
+          "timeKst": "2026-12-05 05:27",
+          "summary": "가이드와이어 연간 매출 가이던스 하향에 9% 하락",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.edaily.co.kr/news/read?newsId=01200486645675568",
+          "tickers": [
+            "GWRE"
+          ]
         }
       ]
     }
   ],
   "stats": {
-    "collected": 949,
-    "afterFilter": 933,
-    "geminiItems": 244,
-    "geminiChunks": 18,
+    "collected": 3446,
+    "afterFilter": 3415,
+    "geminiItems": 727,
+    "geminiChunks": 71,
     "geminiFailedChunks": 0
   }
 }
