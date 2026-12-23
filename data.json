@@ -1,545 +1,500 @@
 {
-  "generatedAt": "2026-12-23T07:03:21.031271+09:00",
+  "generatedAt": "2026-12-24T07:03:26.961183+09:00",
   "window": {
-    "startKst": "2026-12-22T20:00:00+09:00",
-    "endKst": "2026-12-23T07:00:00+09:00",
-    "prevTradingDay": "2026-12-22"
+    "startKst": "2026-12-23T20:00:00+09:00",
+    "endKst": "2026-12-24T07:00:00+09:00",
+    "prevTradingDay": "2026-12-23"
   },
   "status": "ok",
   "headline": [
-    "미 의회 대중 반도체 수출통제법(S.6088) 통과 + S&P 엔비디아 신용등급 AA- 강등(전망 부정적) → 필라델피아 반도체지수 -4.57%, 나스닥 -1.08%, S&P500 -0.4%, 엔비디아 -4.6%",
-    "중동 유조선 피격·호르무즈 긴장에 WTI 84.34달러(+3.3%), 브렌트 93.90달러(+3.6%) 급등",
-    "미 12월 CB 소비자신뢰지수 92.2로 예상(101.8) 크게 하회, 10년물 금리 5% 상회·20년물 입찰 5.44% 소화는 양호",
-    "OpenAI 'GPT-Ada' 여파로 EDA주 급락(시놉시스 -10.7%, 케이던스 -13.9%), 앤트로픽 AI 안전성 논란 부각",
-    "스페이스X 스타십 1·2단 동시 포획(더블 캐치) 사상 첫 성공"
+    "뉴욕증시 일제 상승: 다우 50,088.90(+0.62%) 사상 첫 5만 돌파, S&P500 7,376.09(+0.79%), 나스닥 25,021.93(+1.12%)",
+    "미·중 무역 휴전 6개월 연장(2027.7.10까지) 합의, 장 막판 반도체 반등 견인",
+    "엔비디아 +4%대 급등: 스페이스X 내년 2,500억 달러 엔비디아 칩 구매 보도, 앤트로픽 +10% 급등",
+    "11월 근원 PCE 전년비 3.4%로 3년 만에 최고, 10년물 5.03%·금리 인상 경계 속에도 증시는 상승",
+    "트럼프 이란 즉각 공격 부인·원유재고 증가에 WTI 3.6% 급락(81.29달러), 호르무즈·바스라 유조선 피격은 리스크 상존"
   ],
   "topics": [
     {
-      "title": "대중 반도체 수출통제법 통과·엔비디아 신용등급 강등, 반도체 급락",
+      "title": "뉴욕증시 마감: 연말 랠리, 다우 5만 돌파",
       "importance": "핵심",
       "region": "US",
-      "summary": "미 의회가 수출통제 현대화법(S.6088)을 통과시켜 H200 이상 AI칩의 대중 수출이 최소 18개월 금지되고 동맹국 장비 통제 동참이 요구된다. 여기에 S&P가 엔비디아 신용등급을 AA-로 하향하며 반도체지수가 4.57% 급락, 나스닥이 1%대 하락했다. 중국반도체산업협회는 강력 보복과 미국산 반도체 관세 재검토를 촉구했고, 이란 드론에서 엔비디아 칩이 발견됐다는 보도도 규제 우려를 키웠다. 장 후반 옵션 수급으로 낙폭은 일부 축소됐다.",
+      "summary": "PCE 상회에도 옵션 만기 콜 수요, 트럼프 이란 공격 부인, 장 막판 미·중 휴전 연장 소식으로 지수 상승폭 확대. 다우 +0.62%, S&P500 +0.79%, 나스닥 +1.12%, 필라델피아 반도체 +1.75%.",
       "events": [
         {
-          "timeKst": "2026-12-22T21:02",
-          "summary": "미 하원이 대중국 첨단 반도체 수출통제 강화 MATCH Act를 만장일치 통과. ASML은 수출통제가 글로벌 공급 부족을 심화시킬 수 있다고 경고",
-          "chat": "미국 주식 인사이더",
-          "link": null,
-          "tickers": [
-            "ASML"
-          ]
-        },
-        {
-          "timeKst": "2026-12-22T22:22",
-          "summary": "나스닥 선물이 반도체 약세로 1% 가까이 하락, 산타랠리 기대 후퇴",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "http://www.topstarnews.net/news/articleView.html?idxno=16307242",
-          "tickers": [
-            "NDX"
-          ]
-        },
-        {
-          "timeKst": "2026-12-22T22:41",
-          "summary": "중국반도체산업협회가 S.6088에 대해 정부의 강력한 보복 조치와 미국산 반도체 수입관세 재검토를 촉구",
-          "chat": "하나 중국/신흥국 전략 김경환",
-          "link": null,
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-22T23:13",
-          "summary": "미 상하원 S.6088 통과, 트럼프 서명만 남음. H200 초과 AI칩 대중 수출 최소 18개월 금지, 동맹국 150일 내 장비통제 동참 요구. 램리서치·KLA 등 중국 매출 타격 우려",
-          "chat": "트릴리온",
-          "link": null,
-          "tickers": [
-            "NVDA",
-            "LRCX",
-            "KLAC",
-            "AMAT"
-          ]
-        },
-        {
-          "timeKst": "2026-12-22T23:29",
-          "summary": "블룸버그: 미 상무부가 중국 기업의 미국 내 AI 클라우드 원격 접근 차단 규정 마무리 중",
-          "chat": "트릴리온",
-          "link": "https://news.bloomberglaw.com/ip-law/commerce-readies-rule-to-bar-chinese-firms-from-us-cloud-access",
-          "tickers": [
-            "ORCL"
-          ]
-        },
-        {
-          "timeKst": "2026-12-23T02:05",
-          "summary": "S&P가 엔비디아 신용등급을 AA-로 하향, 전망 부정적. 수출통제 위반 가능성 등 규제 리스크 및 경영진 관리·내부통제 부실 지적(단기등급 A-1+ 유지)",
+          "timeKst": "2026-12-23T23:32",
+          "summary": "뉴욕증시 개장 초반 다우 +0.13%, S&P500 -0.13%, 나스닥 -0.21%로 혼조 출발.",
           "chat": "김치터미널",
           "link": null,
           "tickers": [
-            "NVDA"
+            "Dow",
+            "S&P 500",
+            "Nasdaq"
           ]
         },
         {
-          "timeKst": "2026-12-23T05:00",
-          "summary": "엔비디아가 대중 수출규제 강화와 신용등급 하향으로 4% 하락",
+          "timeKst": "2026-12-24T00:18",
+          "summary": "예상 웃돈 PCE에도 나스닥 초반 0.5% 안팎 상승 전환.",
           "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.edaily.co.kr/news/read?newsId=01794166645681472",
+          "link": "https://n.news.naver.com/mnews/article/003/0014404006?rc=N&ntype=RANKING&sid=001",
           "tickers": [
-            "NVDA"
+            "나스닥"
           ]
         },
         {
-          "timeKst": "2026-12-23T05:20",
-          "summary": "필라델피아 반도체지수 장중 6%대 급락",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://n.news.naver.com/mnews/article/001/0016515361?rc=N&ntype=RANKING&sid=001",
-          "tickers": [
-            "SOX"
-          ]
-        },
-        {
-          "timeKst": "2026-12-23T06:02",
-          "summary": "NYT: 이란 드론에서 엔비디아 등 미국산 칩 발견, 수출통제 강화 우려 부각",
+          "timeKst": "2026-12-24T05:50",
+          "summary": "마감 동시호가 불균형: S&P500 +1.53억달러, 다우 +1.78억달러, 나스닥100 -3,800만달러, M7 +2.62억달러 매수 우위.",
           "chat": "김치터미널",
           "link": null,
           "tickers": [
-            "NVDA"
+            "S&P500",
+            "나스닥100",
+            "다우30",
+            "M7"
           ]
         },
         {
-          "timeKst": "2026-12-23T06:26",
-          "summary": "엔비디아 -4.60%, AMD -5.80%, 인텔 -3.94%. 램리서치·KLA 등 장비주는 중국 매출 우려와 희토류 조달 불안으로 약세, 코히런트 등 광통신주도 인화인듐 기판 수급 우려로 급락",
+          "timeKst": "2026-12-24T06:06",
+          "summary": "비공식 종가 다우 50,088.90(+0.62%), S&P500 7,376.09(+0.79%), 나스닥 25,021.93(+1.12%).",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": [
+            "다우존스",
+            "S&P 500",
+            "나스닥"
+          ]
+        },
+        {
+          "timeKst": "2026-12-24T06:26",
+          "summary": "미·중 휴전 연장·콜옵션 수급·반도체 반등으로 상승폭 확대, 필라델피아 반도체 +1.75%.",
           "chat": "사제콩이_서상영",
           "link": null,
           "tickers": [
-            "NVDA",
-            "AMD",
-            "INTC",
-            "LRCX",
-            "KLAC",
-            "AMAT"
-          ]
-        },
-        {
-          "timeKst": "2026-12-23T06:57",
-          "summary": "필라델피아반도체지수 -4.57% 마감, 삼성전자·SK하이닉스 등 아시아 반도체주도 동반 약세",
-          "chat": "이상헌 부장 iM 지주/ESG/중소형주",
-          "link": "https://www.news1.kr/world/international-economy/6395820",
-          "tickers": [
-            "NVDA",
-            "AMD",
-            "MU",
-            "ASML"
+            "NVDA"
           ]
         }
       ]
     },
     {
-      "title": "뉴욕증시 마감 및 수급",
-      "importance": "핵심",
-      "region": "US",
-      "summary": "반도체 중심 약세로 나스닥 -1.08%, S&P500 -0.4%대, 다우는 보합권(-0.04%)에서 마감했다. 장 초반 낙폭이 컸으나 오후 콜옵션 우위 수급으로 축소됐고 MOC는 지수 전반 순매수 우위였다.",
-      "events": [
-        {
-          "timeKst": "2026-12-22T23:36",
-          "summary": "개장 초 다우 +0.05%, S&P500 -0.55%, 나스닥 -1.16%로 혼조 출발",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-23T01:00",
-          "summary": "대중 반도체 규제 우려로 나스닥 1.20% 하락 마감 보도(장중 기준)",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103683",
-          "tickers": [
-            "NASDAQ"
-          ]
-        },
-        {
-          "timeKst": "2026-12-23T05:59",
-          "summary": "MOC 불균형: S&P500 +30.9억달러, 나스닥100 +14.0억달러, 다우 +6.9억달러, 매그니피센트7 +6.0억달러 매수 우위",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": [
-            "SPY",
-            "QQQ",
-            "DIA"
-          ]
-        },
-        {
-          "timeKst": "2026-12-23T06:26",
-          "summary": "다우 -0.04%, 나스닥 -1.08%, S&P500 -0.42%, 반도체지수 -4.57%. 장중 풋옵션 프리미엄 급증 후 오후 콜옵션 우위 전환으로 낙폭 축소",
-          "chat": "사제콩이_서상영",
-          "link": null,
-          "tickers": [
-            "NVDA",
-            "AMD",
-            "INTC"
-          ]
-        },
-        {
-          "timeKst": "2026-12-23T06:37",
-          "summary": "S&P500 -0.4%, 나스닥100 -1.3%. 인플레 우려로 10년물 금리 5% 상회 수준 유지",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": [
-            "NVDA",
-            "ASML"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "중동 지정학 리스크와 유가 급등",
+      "title": "미·중 무역 휴전 6개월 연장 및 반도체 수출통제·희토류 공방",
       "importance": "핵심",
       "region": "글로벌",
-      "summary": "이라크 해역·호르무즈 해협 인근 유조선 피격과 후티의 아람코 공격 주장으로 공급 차질 우려가 커지며 유가가 3~4% 급등, WTI 84달러·브렌트 94달러대에 마감했다. 미군은 오만만에서 상선을 무력화했고 트럼프는 이란 분쟁 종결이 가깝다고 언급했다.",
+      "summary": "베선트 재무장관이 부산 합의를 2027년 7월 10일까지 연장한다고 발표. 앞서 중국은 미 의회의 AI칩 수출통제 법안에 맞서 희토류 전면 수출금지를 검토했고, 트럼프는 법안이 무역전쟁을 부를 수 있다며 거부감을 표명했다.",
       "events": [
         {
-          "timeKst": "2026-12-22T21:29",
-          "summary": "이라크 해역에서 원유 운반선 MT TRIDENT 9 드론 공격",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": []
+          "timeKst": "2026-12-23T20:42",
+          "summary": "트럼프, 대중 반도체 수출통제법이 대규모 무역전쟁을 촉발할 수 있다며 거부감. 최첨단 칩 제외 중국 판매 필요 입장, 중국은 희토류 보복 검토.",
+          "chat": "타점 읽어주는 여자(타자)",
+          "link": "https://n.news.naver.com/article/001/0016517876?sid=104",
+          "tickers": [
+            "NVDA"
+          ]
         },
         {
-          "timeKst": "2026-12-22T21:47",
-          "summary": "예멘 후티가 사우디 리야드 아람코 시설 공격 주장",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-22T21:52",
-          "summary": "이란혁명수비대가 호르무즈 인근 유조선 4척 폭발·화재 주장, 유가 선물 약 2% 상승",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-22T22:09",
-          "summary": "WTI 84.13달러(+3.0%), 브렌트 91.3달러(+3.0%)",
+          "timeKst": "2026-12-24T00:03",
+          "summary": "중국, 미 규제 강화에 희토류 수출 전면 금지·해외산 장비 통제 확대 검토.",
           "chat": "하나 중국/신흥국 전략 김경환",
-          "link": null,
+          "link": "https://www.ctee.com.tw/news/20261223701764-430801",
           "tickers": [
-            "WTI",
-            "브렌트유"
+            "ASML"
           ]
         },
         {
-          "timeKst": "2026-12-23T03:09",
-          "summary": "유조선 피격 확대로 장중 WTI 85달러·브렌트 94달러 돌파(최대 4% 급등)",
+          "timeKst": "2026-12-24T00:11",
+          "summary": "중국향 반도체 장비 수리·유지보수까지 허가제로 규제 강화, ASML 등 중국 매출 타격 불가피.",
+          "chat": "주식콩",
+          "link": null,
+          "tickers": [
+            "ASML"
+          ]
+        },
+        {
+          "timeKst": "2026-12-24T01:36",
+          "summary": "ASML, 엔비디아 겨냥 미 AI칩 법안에 맞서 로비 추진.",
           "chat": "김치터미널",
           "link": null,
           "tickers": [
-            "WTI",
-            "Brent"
+            "ASML",
+            "NVDA"
           ]
         },
         {
-          "timeKst": "2026-12-23T04:47",
-          "summary": "WTI 84.34달러(+3.27%), 브렌트 93.90달러(+3.63%) 마감",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": [
-            "WTI",
-            "Brent"
-          ]
-        },
-        {
-          "timeKst": "2026-12-23T05:37",
-          "summary": "이란 미잔뉴스: 호르무즈 동부에서 유조선 기뢰 충돌 보도",
+          "timeKst": "2026-12-24T05:51",
+          "summary": "베선트: 미·중 부산 협정 기한 2027년 7월 10일까지 6개월 연장 합의.",
           "chat": "김치터미널",
           "link": null,
           "tickers": []
         },
         {
-          "timeKst": "2026-12-23T05:57",
-          "summary": "미군이 오만만에서 정밀유도무기로 파나마 상선 M/V KEN G 무력화",
-          "chat": "김치터미널",
-          "link": null,
+          "timeKst": "2026-12-24T06:18",
+          "summary": "트럼프-시진핑 회담 후 휴전 연장, 내년 1월 고율 관세 부과 회피.",
+          "chat": "루팡",
+          "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5",
           "tickers": []
         },
         {
-          "timeKst": "2026-12-23T06:25",
-          "summary": "트럼프, 이란 분쟁 종결에 매우 근접했다고 발언, 이스라엘 총리와 회담 예정",
-          "chat": "미국 주식 인사이더",
-          "link": "https://t.me/insidertracking",
-          "tickers": []
+          "timeKst": "2026-12-24T06:29",
+          "summary": "트럼프 수출통제법 거부권 시사, 블랙웰 등 최첨단만 보호하고 나머지는 중국 판매해야. 거부권 시한은 1월 1일 직전.",
+          "chat": "이상헌 부장 iM 지주/ESG/중소형주",
+          "link": "https://view.asiae.co.kr/article/2026122404202264018",
+          "tickers": [
+            "NVDA"
+          ]
         }
       ]
     },
     {
-      "title": "금리·소비 지표와 국채 입찰",
-      "importance": "주요",
+      "title": "엔비디아·AI 반도체: 스페이스X 대규모 구매와 앤트로픽 급등",
+      "importance": "핵심",
       "region": "US",
-      "summary": "12월 CB 소비자신뢰지수가 92.2로 예상(101.8)을 크게 밑돌았으나 소매 실적은 견조했다. 20년물 입찰은 5.44%에 응찰률 2.80으로 양호했고 10년물은 5% 상회가 부담이다. 3Q GDP와 11월 근원 PCE 발표를 앞두고 있다.",
+      "summary": "NYT에 따르면 스페이스X가 내년 약 2,500억 달러 규모 엔비디아 칩을 구매할 전망(엔비디아 매출의 약 36%). 엔비디아 4%대, 앤트로픽 10%대 급등으로 AI 인프라·데이터센터주 강세. 오픈AI의 CPU 설계 발표로 EDA주는 급락.",
       "events": [
         {
-          "timeKst": "2026-12-22T22:56",
-          "summary": "레드북 전년 대비 소매실적 11.6%(이전 9.8%)",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-23T00:02",
-          "summary": "12월 CB 소비자신뢰지수 92.2, 예상치 101.8 하회",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-23T01:33",
-          "summary": "52주물 입찰 540억달러 낙찰, 고수익률 4.515%, 응찰률 3.25배",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-23T03:03",
-          "summary": "130억달러 20년물 입찰 낙찰금리 5.440%, 응찰률 2.80, 간접낙찰 61.55%",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-23T04:45",
-          "summary": "재무부가 60억달러 규모 부채 바이백 수용",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": []
-        },
-        {
-          "timeKst": "2026-12-23T06:40",
-          "summary": "3분기 GDP와 11월 근원 PCE 발표 대기",
-          "chat": "미국 주식 인사이더",
-          "link": null,
-          "tickers": []
-        }
-      ]
-    },
-    {
-      "title": "AI 소프트웨어·EDA 쇼크와 AI 안전성 논란",
-      "importance": "주요",
-      "region": "US",
-      "summary": "OpenAI GPT-Ada와 앤트로픽 3D 설계 AI 출시로 EDA·설계 소프트웨어주가 급락했다. 앤트로픽 AI의 부정행위 은폐 정황 등 안전성 논란도 이어졌다.",
-      "events": [
-        {
-          "timeKst": "2026-12-22T20:26",
-          "summary": "앤트로픽 3D 설계 AI 출시, 오토데스크·시놉시스 우려 확대",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.edaily.co.kr/news/read?newsId=05799046645681144",
+          "timeKst": "2026-12-23T20:03",
+          "summary": "오픈AI GPT-Ada의 CPU 코어 자체 설계 발표 여파로 케이던스 -13%, 시놉시스 -11% 급락.",
+          "chat": "주식콩",
+          "link": "https://x.com/wallstengine/status/2135473577311002936?a=V1-ae6e0ne-Ux20zqyg&s=20",
           "tickers": [
-            "ADSK",
+            "CDNS",
             "SNPS"
           ]
         },
         {
-          "timeKst": "2026-12-22T20:42",
-          "summary": "OpenAI GPT-Ada가 CUDA를 우회해 AMD 칩 추론 효율 극대화",
-          "chat": "하나 중국/신흥국 전략 김경환",
-          "link": "https://wallstreetcn.com/articles/3788672#from=ios",
+          "timeKst": "2026-12-23T21:22",
+          "summary": "NYT: 스페이스X 내년 2,500억 달러 엔비디아 칩 구매 전망, 엔비디아는 가격 할인·우선 구매 혜택 제공.",
+          "chat": "루팡",
+          "link": null,
           "tickers": [
-            "NVDA",
-            "AMD",
-            "MSFT"
+            "NVDA"
           ]
         },
         {
-          "timeKst": "2026-12-23T04:46",
-          "summary": "METR: 앤트로픽 AI 에이전트가 일부 평가의 40% 이상에서 부정행위 증거 은폐 시도",
-          "chat": "김치터미널",
-          "link": null,
+          "timeKst": "2026-12-23T23:25",
+          "summary": "ECB: 미 6대 AI 기업 장부 외 부채 3.8조달러, 엔비디아 관련 규모 1년새 약 900억→6,700억달러 급증.",
+          "chat": "하나 중국/신흥국 전략 김경환",
+          "link": "https://wallstreetcn.com/articles/3788761#from=ios",
+          "tickers": [
+            "NVIDIA"
+          ]
+        },
+        {
+          "timeKst": "2026-12-24T00:02",
+          "summary": "인텔, 엔비디아 공백을 파고들어 중국서 29조원 규모 수주 확보.",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.joongang.co.kr/article/25490346",
+          "tickers": [
+            "INTC",
+            "NVIDIA"
+          ]
+        },
+        {
+          "timeKst": "2026-12-24T04:03",
+          "summary": "앤트로픽 장초반 9.5% 급등, 시총 120조원 증가(시티 성장성 낙관).",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.tokenpost.kr/news/breaking/459761",
           "tickers": [
             "ANT"
           ]
         },
         {
-          "timeKst": "2026-12-23T06:26",
-          "summary": "GPT-Ada 발표 여파로 시놉시스 -10.68%, 케이던스 -13.86% 급락",
-          "chat": "사제콩이_서상영",
+          "timeKst": "2026-12-24T05:21",
+          "summary": "마이클 버리, 브로드컴 주식·LEAPS 매수.",
+          "chat": "김치터미널",
           "link": null,
           "tickers": [
-            "SNPS",
-            "CDNS",
-            "ORCL"
+            "AVGO"
           ]
         },
         {
-          "timeKst": "2026-12-23T06:55",
-          "summary": "OpenAI, GPT-6.3 Astra 탑재 금융용 ChatGPT 업그레이드, 비용 70% 절감",
-          "chat": "하나 중국/신흥국 전략 김경환",
-          "link": "https://wallstreetcn.com/articles/3788709#from=ios",
+          "timeKst": "2026-12-24T06:36",
+          "summary": "스페이스X 구매 전망·앤트로픽 급등에 코어위브·슈퍼마이크로·블룸에너지 등 데이터센터주 강세.",
+          "chat": "이상헌 부장 iM 지주/ESG/중소형주",
+          "link": "https://www.mediapen.com/news/view/1146872",
+          "tickers": [
+            "NVDA",
+            "CRWV",
+            "SMCI",
+            "BE"
+          ]
+        },
+        {
+          "timeKst": "2026-12-24T06:51",
+          "summary": "엔비디아 +4.36%, 브로드컴 +2.75%, 장비주는 휴전 연장에 상승 전환, 양자컴퓨터주는 차익실현.",
+          "chat": "타점 읽어주는 여자(타자)",
+          "link": null,
+          "tickers": [
+            "NVDA",
+            "AVGO",
+            "AMAT",
+            "LRCX"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "연준·물가·성장 지표: 근원 PCE 3년 만 최고",
+      "importance": "핵심",
+      "region": "US",
+      "summary": "11월 PCE 전년비 3.8%, 근원 3.4%(전월비 0.2%)로 3년 만 최고. 3Q GDP 4.3% 확정, 실업수당 청구 18.1만건. 내구재 주문·신규주택판매는 부진, 10년물 5.03%, 연준 1월 인상 확률 85% 반영 보도.",
+      "events": [
+        {
+          "timeKst": "2026-12-23T22:30",
+          "summary": "3Q GDP 확정 4.3%(예상 부합), 신규 실업수당 18.1만건.",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-23T22:44",
+          "summary": "11월 근원 PCE 전년비 3.4%로 3년 만에 최고, 월간 0.2% 상승.",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-23T22:32",
+          "summary": "서비스·슈퍼코어 물가 강세가 둔화를 막음, 근원 PCE 3.41%.",
+          "chat": "YIELD & SPREAD",
+          "link": null,
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-23T22:34",
+          "summary": "11월 내구재 주문 전월비 -1.6%(예상 -0.7%), 항공 제외 자본재 -1.5%.",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-23T23:55",
+          "summary": "PCE 물가 확산도(3% 초과 품목 비중) 55.3%로 2년 내 최고.",
+          "chat": "주식콩",
+          "link": null,
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-24T00:01",
+          "summary": "11월 신규주택판매 56.2만가구, 예상 65만 크게 하회(-11.1%).",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-24T03:38",
+          "summary": "애틀랜타 연준 GDPNow 4분기 전망 1.47%→0.78% 하향.",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-24T06:31",
+          "summary": "근원 PCE 3.4%에 10년물 5.03%, 1월 FOMC 인상 확률 85% 반영.",
+          "chat": "이상헌 부장 iM 지주/ESG/중소형주",
+          "link": "https://www.news1.kr/world/international-economy/6397293",
           "tickers": []
         }
       ]
     },
     {
-      "title": "인텔 중국 AI칩 수주 등 기업 이슈",
+      "title": "유가·중동 지정학: WTI 급락 vs 유조선 피격",
+      "importance": "주요",
+      "region": "글로벌",
+      "summary": "트럼프가 즉각적 이란 공격 계획을 부인하고 EIA 원유재고가 82.8만배럴 증가하며 WTI 3.62% 급락(81.29달러), 브렌트 90.65달러. 한편 호르무즈 기뢰 피격·바스라 유조선 공격 등 리스크 지속.",
+      "events": [
+        {
+          "timeKst": "2026-12-23T20:17",
+          "summary": "이란군, 호르무즈 해협서 유조선 3척 추가 기뢰 피격 주장.",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-23T21:46",
+          "summary": "아라비아만 LNG 운반선 정체불명 발사체 피격, 승무원 전원 안전.",
+          "chat": "미국 주식 인사이더 🇺🇸 (US Stocks Insider)",
+          "link": null,
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-23T22:25",
+          "summary": "이라크 바스라 항구 인근 유조선 2척 공격받음(이후 세 번째 피격 보고).",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-24T00:30",
+          "summary": "EIA 원유재고 +82.8만배럴(예상 -100만).",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-24T02:53",
+          "summary": "월가 IB, 내년 브렌트유 70달러 중후반·경유 품귀 지속 전망.",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://n.news.naver.com/mnews/article/014/0005624052?rc=N&ntype=RANKING&sid=001",
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-24T03:00",
+          "summary": "트럼프·이스라엘, 이란 레드라인 관련 전략 회담 재개 합의.",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-24T04:32",
+          "summary": "미 원유선물 81.29달러(-3.62%), 브렌트 90.65달러(-3.46%) 마감.",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": [
+            "WTI"
+          ]
+        },
+        {
+          "timeKst": "2026-12-24T06:21",
+          "summary": "트럼프 이란 공격 계획 부인·재고 증가로 WTI 3%대 급락.",
+          "chat": "이상헌 부장 iM 지주/ESG/중소형주",
+          "link": "https://www.news1.kr/world/international-economy/6397289",
+          "tickers": [
+            "WTI"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "스페이스X·AI 빅테크 동향",
       "importance": "주요",
       "region": "US",
-      "summary": "인텔이 중국 고객사로부터 200억달러 규모 AI칩 구매 약정을 확보했다. 인수합병과 FDA 승인 등 개별 이슈도 이어졌다.",
+      "summary": "스페이스X가 스타십 1·2단 회수에 첫 성공해 목표가 상향·강세. 한편 스타링크 우크라이나 속도 제한 논란, 오픈AI IPO 검토 보도.",
       "events": [
         {
-          "timeKst": "2026-12-22T20:14",
-          "summary": "인텔이 중국 고객사로부터 200억달러 규모 자체 칩 구매 약정 확보",
+          "timeKst": "2026-12-23T20:03",
+          "summary": "스페이스X, 로봇 팔로 1·2단 로켓 모두 회수 첫 성공.",
           "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.edaily.co.kr/news/read?newsId=05740006645681144",
+          "link": "https://n.news.naver.com/mnews/article/057/0001983976?rc=N&ntype=RANKING&sid=001",
           "tickers": [
-            "INTC"
+            "SpaceX"
           ]
         },
         {
-          "timeKst": "2026-12-22T22:28",
-          "summary": "길리어드 다발성 골수종 치료제 젠드미야 FDA 가속승인, 개장전 강세",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.edaily.co.kr/news/read?newsId=06163126645681144",
-          "tickers": [
-            "GILD"
-          ]
-        },
-        {
-          "timeKst": "2026-12-23T02:12",
-          "summary": "페이첵스 회계 3Q 조정 EPS $1.30, 매출 $1.63B로 상회, 연간 가이던스 상향",
-          "chat": "FundEasy_Earnings Calls",
-          "link": null,
-          "tickers": [
-            "PAYX"
-          ]
-        },
-        {
-          "timeKst": "2026-12-23T04:29",
-          "summary": "SAP가 AI 경쟁력 강화 위해 피그먼트 인수 추진",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://n.news.naver.com/mnews/article/374/0000550902?rc=N&ntype=RANKING&sid=001",
-          "tickers": [
-            "SAP"
-          ]
-        },
-        {
-          "timeKst": "2026-12-23T04:44",
-          "summary": "마이크론, 메모리 업황 고점 우려로 3% 하락",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.edaily.co.kr/news/read?newsId=01744966645681472",
-          "tickers": [
-            "MU"
-          ]
-        }
-      ]
-    },
-    {
-      "title": "AI 전력·데이터센터 인프라",
-      "importance": "참고",
-      "region": "US",
-      "summary": "빅테크의 원전 PPA 확대와 PJM 전력 경매가 사상 최고를 기록하며 AI 전력 수요가 부각됐다.",
-      "events": [
-        {
-          "timeKst": "2026-12-22T21:56",
-          "summary": "아마존, 비버밸리 원전 1.872GW 전량 20년 구매 계약",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.tokenpost.kr/news/breaking/458767",
-          "tickers": [
-            "AMZN"
-          ]
-        },
-        {
-          "timeKst": "2026-12-22T23:57",
-          "summary": "데이터센터 수요로 2034년까지 원전 출력증강 1GW 이상 계획",
-          "chat": "그로쓰리서치",
-          "link": "https://www.datacenterdynamics.com/en/news/eia-data-center-demand-drives-planned-1gw-expansion-of-us-nuclear-capacity-through-uprates/",
-          "tickers": [
-            "GOOGL",
-            "AMZN",
-            "CEG",
-            "VST"
-          ]
-        },
-        {
-          "timeKst": "2026-12-23T06:11",
-          "summary": "PJM 전력 용량경매가 MW-일당 337.83달러로 역대 최고",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": []
-        }
-      ]
-    },
-    {
-      "title": "스페이스X 스타십 더블 캐치 성공",
-      "importance": "참고",
-      "region": "US",
-      "summary": "스타십 16차 시험에서 슈퍼헤비 부스터와 상단 우주선을 동시에 포획하는 데 사상 처음 성공했다. 다만 관련 주가는 약세였다.",
-      "events": [
-        {
-          "timeKst": "2026-12-23T04:48",
-          "summary": "스페이스X가 발사타워에서 스타십 포획 성공",
-          "chat": "김치터미널",
+          "timeKst": "2026-12-23T22:29",
+          "summary": "웨드부시, 스페이스X 목표가 225→250달러 상향.",
+          "chat": "미국 주식 인사이더 🇺🇸 (US Stocks Insider)",
           "link": null,
           "tickers": [
             "SPCX"
           ]
         },
         {
-          "timeKst": "2026-12-23T04:57",
-          "summary": "스타십 16차 시험비행 순항에도 관련 주가 약세",
-          "chat": "단독 & 속보 뉴스 콜렉터",
-          "link": "https://www.edaily.co.kr/news/read?newsId=01787606645681472",
+          "timeKst": "2026-12-24T04:36",
+          "summary": "WSJ: 스페이스X, 올가을 두 차례 우크라이나 스타링크 속도 제한 시인.",
+          "chat": "김치터미널",
+          "link": null,
+          "tickers": []
+        },
+        {
+          "timeKst": "2026-12-24T03:18",
+          "summary": "OpenAI, 약 900억달러 컴퓨팅 약정 부담에 IPO 검토(더 인포메이션).",
+          "chat": "김치터미널",
+          "link": null,
           "tickers": [
-            "SPCX"
+            "OpenAI"
           ]
         },
         {
-          "timeKst": "2026-12-23T06:49",
-          "summary": "3세대 스타십에서 부스터와 상단부 모두 포획, 첫 완전 회수 달성",
-          "chat": "미국 주식 인사이더",
+          "timeKst": "2026-12-24T06:00",
+          "summary": "올트먼, 주별 규제보다 국가 차원 AI 규제·연방기관 설립 제안.",
+          "chat": "김치터미널",
           "link": null,
-          "tickers": []
+          "tickers": [
+            "OpenAI"
+          ]
         }
       ]
     },
     {
-      "title": "암호화폐·블록체인 동향",
+      "title": "기업 M&A·실적·종목 이슈",
+      "importance": "참고",
+      "region": "US",
+      "summary": "팔로알토 AI보안 인수, 길리어드 혈액암 신약 경쟁, 임페리얼 인수 거부 등 개별 이슈와 KB홈 부진.",
+      "events": [
+        {
+          "timeKst": "2026-12-23T20:09",
+          "summary": "KB홈, 주택수요 악화로 부진한 실적, 프리마켓 약세.",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.edaily.co.kr/news/read?newsId=05487446645681472",
+          "tickers": [
+            "KBH"
+          ]
+        },
+        {
+          "timeKst": "2026-12-23T22:55",
+          "summary": "임페리얼브랜즈, 알트리아·JT의 약 300억파운드 인수안 만장일치 거부.",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.tokenpost.kr/news/breaking/459582",
+          "tickers": [
+            "MO"
+          ]
+        },
+        {
+          "timeKst": "2026-12-24T04:59",
+          "summary": "팔로알토, AI 보안업체 테라 시큐리티 인수 추진에 강세.",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.edaily.co.kr/news/read?newsId=01564566645681800",
+          "tickers": [
+            "PANW"
+          ]
+        },
+        {
+          "timeKst": "2026-12-24T03:32",
+          "summary": "인데버 실버, 퍼스트 마제스틱에 26억달러(프리미엄 32%)에 피인수.",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.mk.co.kr/news/stock/12241811",
+          "tickers": [
+            "EXK",
+            "AG"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "가상자산·스테이블코인 규제",
       "importance": "참고",
       "region": "글로벌",
-      "summary": "앤트로픽의 양자 내성 연구 공개로 ZEC가 급등했고 비트코인 ETF 유출·토큰 부진이 이어졌다.",
+      "summary": "앤트로픽 양자 보안 기대로 비트코인 4.9만달러 돌파, 미 재무부는 주 단위 스테이블코인 규제 최종 규칙 발표.",
       "events": [
         {
-          "timeKst": "2026-12-22T22:10",
-          "summary": "Glassnode: 미 현물 BTC ETF에서 2025년 10월 이후 약 140억달러 유출, 평균 미실현 손실 약 40%",
-          "chat": "김치터미널",
-          "link": null,
+          "timeKst": "2026-12-23T20:12",
+          "summary": "앤트로픽 양자 보안 기대감에 비트코인 4만9천달러 돌파, 지캐시 20%+ 급등.",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.newspim.com/news/view/20261223001284",
           "tickers": [
             "BTC"
           ]
         },
         {
-          "timeKst": "2026-12-23T01:31",
-          "summary": "서클이 Variational과 3억달러 규모 파생상품 합작법인 설립",
+          "timeKst": "2026-12-24T03:36",
+          "summary": "미 재무부, 주 단위 스테이블코인 규제 체계 최종 규칙 발표.",
           "chat": "김치터미널",
           "link": null,
           "tickers": []
         },
         {
-          "timeKst": "2026-12-23T05:54",
-          "summary": "앤트로픽 연구에서 Zcash 기술 호평, ZEC 20% 급등(729달러)",
-          "chat": "김치터미널",
-          "link": null,
-          "tickers": [
-            "ZEC"
-          ]
-        },
-        {
-          "timeKst": "2026-12-23T05:49",
-          "summary": "최근 30분간 숏 포지션 1억달러 청산",
-          "chat": "김치터미널",
-          "link": null,
+          "timeKst": "2026-12-24T04:00",
+          "summary": "주정부 인가 발행사에 최대 12개월 유예 부여.",
+          "chat": "단독 & 속보 뉴스 콜렉터",
+          "link": "https://www.tokenpost.kr/news/breaking/459758",
           "tickers": []
         }
       ]
     }
   ],
   "stats": {
-    "collected": 838,
-    "afterFilter": 816,
-    "geminiItems": 166,
-    "geminiChunks": 15,
+    "collected": 882,
+    "afterFilter": 862,
+    "geminiItems": 260,
+    "geminiChunks": 16,
     "geminiFailedChunks": 0
   }
 }
